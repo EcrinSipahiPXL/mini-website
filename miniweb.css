@@ -1,9 +1,20 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
 .naam {
     font-family: cursive;
     color: brown;
 }
 h1 {
     border: 4px solid brown;
+    }
+
+.menu{
+    width: 400px;
+    float: left;
+    height: 70px;
 }
 body {
     background-color: beige;

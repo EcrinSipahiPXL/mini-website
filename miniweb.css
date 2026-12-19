@@ -57,4 +57,15 @@ div img{
     left: 50%;
     transform: translateX(-50%);
 }
+div h2 {
+    margin: 20%;
+    margin-left: 1%;
+    display: flex;
+    }
+ div p {
+    display: flex;
+    
+ }   
+
+  
 

@@ -28,8 +28,15 @@ header {
  .cursive{
     font-family: cursive;
     font-size: xx-large;
-    color: darkgray; 
- }    
+    color: brown; 
+    margin-top: 350px;
+    text-align: center;
+    
+ }  
+ .knop h1 {
+    margin-left: 20px;
+    margin-top: 20px;
+ }  
 
 .menu a{ 
     text-decoration: none;
@@ -57,11 +64,29 @@ div img{
     left: 50%;
     transform: translateX(-50%);
 }
-div h2 {
-    margin: 20%;
-    margin-left: 1%;
+.about{
     display: flex;
-    }
- 
-  
+    align-items: flex-start;
+    gap: 30px;
 
+
+}
+ .about img {
+    width: 200px;
+    margin-top: 10px;
+ }
+ .about-tekst {
+    display: block;
+    flex-direction: column;
+    max-width: 500px;
+    justify-content: flex-start;
+ }
+ .about-tekst h2{
+    display: block;
+    margin-top: 0;
+    margin-bottom: 15PX;
+ }
+.about-tekst p {
+    display: block;
+    margin-top: 0;
+}

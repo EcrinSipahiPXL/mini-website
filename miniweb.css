@@ -90,3 +90,10 @@ div img{
     display: block;
     margin-top: 0;
 }
+.link-kleur{
+    color: brown;
+}
+.skills{
+    margin-left: 20px;
+    margin-top: 50px;
+}

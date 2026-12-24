@@ -93,7 +93,24 @@ div img{
 .link-kleur{
     color: brown;
 }
-.skills{
+.skills {
     margin-left: 20px;
-    margin-top: 50px;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 30px;
+}
+.skiils {
+    width: 300px;
+}
+.ontwerpen {
+    width: 27%
+}
+.fotos{
+    display: flex;
+    gap: 15px;
+}
+.fotos img {
+    width: 200px;
+    height: auto;
 }
